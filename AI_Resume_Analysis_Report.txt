@@ -1,0 +1,25 @@
+Here are suitable entry-level Data Analyst jobs and internship opportunities tailored to your preferred locations (**Nashik, Pune, or Remote**):
+
+### **1. Entry-Level Data Analyst & Fresher Positions**
+* **Job Title:** Entry Level Data Analyst
+  * **Company / Source Platform:** [Indeed - Entry Level Data Analyst Jobs in Nashik](https://in.indeed.com/q-entry-level-data-analyst-l-nashik,-maharashtra-jobs.html)
+  * **Details:** Openings matching local and regional data cleansing, data mining, and storage structures suited for early-career professionals.
+
+* **Job Title:** Junior Data Analyst / Business Analyst (Freshers)
+  * **Company / Source Platform:** [Internshala - Data Analytics Freshers Jobs in Pune & Work From Home](https://internshala.com/fresher-jobs/data-analytics-jobs-in-pune/work-from-home/)
+  * **Details:** Features active junior positions for freshers specializing in data wrangling, reporting, and basic analytics across Pune and remote setups.
+
+* **Job Title:** Entry-Level Data Analyst
+  * **Company / Source Platform:** [Glassdoor - Entry Level Data Analyst Jobs in Pune](https://www.glassdoor.com/Job/pune-entry-level-data-analyst-jobs-SRCH_IL.0,4_IM1072_KO5,29.htm)
+  * **Details:** Compiles active local openings in Pune with estimated salary ranges and direct application options for junior analysts.
+
+---
+
+### **2. Data Analytics & Data Science Internships**
+* **Job Title:** Data Analytics Work From Home / Remote Intern
+  * **Company / Source Platform:** [Internshala - Data Analytics Work From Home Internships](https://internshala.com/internships/work-from-home-data-analytics-internships/)
+  * **Details:** Over 50 active remote and Pune-targeted data analytics internship listings offering practical exposure to data cleaning, Python, and visualization tools.
+
+* **Job Title:** Data Science & Analytics Remote Internship
+  * **Company / Source Platform:** [Internshala - Data Science Work From Home Internships in Pune](https://internshala.com/internships/work-from-home-data-science-internships-in-pune/)
+  * **Details:** Verified virtual internship opportunities involving machine learning basics, Exploratory Data Analysis (EDA), and Python programming.
